@@ -2,7 +2,8 @@
 
 A data-driven analysis of rice cultivation in Sri Lanka. The project asks whether Sri Lanka could cut its paddy area by one-third and use the released land for more profitable activities, or whether it should keep the current area and raise revenue through value-added rice products and by-products (straw, husk, bran).
 
-> Status: **Phase 1, data cleaning in progress.** Findings will be added here as the analysis progresses.
+> Status: **Phase 1, data cleaning, is complete.** The main finding so far: in the official data, production for 22 Maha seasons was listed against the wrong districts. I corrected 439 values. Next is exploring the data.
+
 
 ## Research questions
 
