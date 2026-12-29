@@ -2,7 +2,7 @@
 
 A data-driven analysis of rice cultivation in Sri Lanka. The project asks whether Sri Lanka could cut its paddy area by one-third and use the released land for more profitable activities, or whether it should keep the current area and raise revenue through value-added rice products and by-products (straw, husk, bran).
 
-> Status: **Data cleaning and exploration are complete.** I found that the official data listed production for 22 Maha seasons against the wrong districts, and corrected 439 values. First result: cutting one-third of the paddy land would reduce production by 25 to 33%, even though the country already uses more rice than it grows. Next is the value of straw, husk and bran.s
+> Status: **Data cleaning and exploration are complete.** I found that the official data listed production for 22 Maha seasons against the wrong districts, and corrected 439 values. First result: cutting one-third of the paddy land would reduce production by 25 to 33%, even though the country already uses more rice than it grows. Next is the value of straw, husk and bran.
 
 ## Research questions
 
